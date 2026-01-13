@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Live on Twitch</title>
+</head>
+<body>
+
+<h2>🔴 Live on Twitch — Come Say Hi!</h2>
+
+<div id="twitch-embed"></div>
+
+<script src="https://player.twitch.tv/js/embed/v1.js"></script>
+<script>
+  new Twitch.Player("twitch-embed", {
+    channel: "selfiexo",
+    parent: ["xoselfieox-hub.github.io"],
+    autoplay: true,
+    muted: true
+  });
+</script>
+
+</body>
+</html>
